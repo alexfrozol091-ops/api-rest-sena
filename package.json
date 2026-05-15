@@ -1,0 +1,15 @@
+{
+  "name": "api-componentes-pc",
+  "version": "1.0.0",
+  "description": "Servicios web registro y login",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.3"
+  }
+}
