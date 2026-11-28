@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: rechaza registro cuando faltan campos obligatorios
+ok 1 - rechaza registro cuando faltan campos obligatorios
+  ---
+  duration_ms: 1.046861
+  type: 'test'
+  ...
+# Subtest: rechaza correo con formato inválido
+ok 2 - rechaza correo con formato inválido
+  ---
+  duration_ms: 0.229512
+  type: 'test'
+  ...
+# Subtest: exige mínimo ocho caracteres para la contraseña nueva
+ok 3 - exige mínimo ocho caracteres para la contraseña nueva
+  ---
+  duration_ms: 0.164349
+  type: 'test'
+  ...
+# Subtest: normaliza espacios y correo en un registro válido
+ok 4 - normaliza espacios y correo en un registro válido
+  ---
+  duration_ms: 0.707169
+  type: 'test'
+  ...
+# Subtest: valida datos mínimos de inicio de sesión
+ok 5 - valida datos mínimos de inicio de sesión
+  ---
+  duration_ms: 0.151935
+  type: 'test'
+  ...
+# Subtest: extrae un token Bearer correctamente
+ok 6 - extrae un token Bearer correctamente
+  ---
+  duration_ms: 0.187304
+  type: 'test'
+  ...
+# Subtest: rechaza encabezados de autorización ausentes o mal formados
+ok 7 - rechaza encabezados de autorización ausentes o mal formados
+  ---
+  duration_ms: 0.095474
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.759472
